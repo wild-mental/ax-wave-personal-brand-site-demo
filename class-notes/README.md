@@ -1,0 +1,11 @@
+# 수업 판서 기록
+
+수업 중 화면에 적힌 예제와 설명을 원문 그대로 순서대로 남깁니다. 파일 이름은 `day<날>-<순서>-<주제>.md`입니다.
+
+> 판서에 나오는 수강생 이름과 사례는 수업 기록용입니다. 공개 사이트 폴더에는 넣지 않습니다.
+
+| 순서 | 날 | 주제 | 파일 |
+|---|---|---|---|
+| 01 | Day 1 · 2026-12-09 | 일화 발굴 Tip — 강한 일화로 셀프인터뷰 쿠셔닝하기 · 이해하기 쉬워야 한다(TMI 빼기) | [day1-01-anecdote-self-interview-cushioning.md](day1-01-anecdote-self-interview-cushioning.md) |
+| 02 | Day 1 · 2026-12-09 | 메인 슬로건 추출 워밍업 — 가치 키워드, 초년생 슬로건 구조, 슬로건 예시 3건 | [day1-02-main-slogan-warmup-brainstorm.md](day1-02-main-slogan-warmup-brainstorm.md) |
+| 03 | Day 1 · 2026-12-09 | 오후 오프닝 — 개인 브랜딩의 타게팅이 날카로워야 하는 이유 | [day1-03-afternoon-opening-sharp-targeting.md](day1-03-afternoon-opening-sharp-targeting.md) |
