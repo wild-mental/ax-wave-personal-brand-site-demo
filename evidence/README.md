@@ -15,7 +15,7 @@
 | [`photos/grain-bridge/`](photos/grain-bridge/) | ⑤ 현장 실사 | 곡물·창고·하역·운송 현장 사진 (퍼블릭 도메인 · CC0), 출처 기록 `CREDITS.md` | 14 |
 | [`generated-images/grain-bridge/`](generated-images/grain-bridge/) | 생성 이미지 | 매칭 단계 일러스트 (AI 생성, 실제 장소 아님) | 1 |
 | [`data/`](data/) | ① 숫자 카드 · ② 수치 그래프 | 핵심 수치 정리 [`key-numbers.md`](data/key-numbers.md), GrainBridge 원천 데이터 `mock-data.ts` | 2 |
-| [`documents/`](documents/) | 기획 문서 | 각 프로젝트 README, GrainBridge 초기 기획서(`blueprint.md`) | 3 |
+| [`documents/`](documents/) | 기획 문서 | 각 프로젝트 README, APEX 기초 PRD(`precision_health_performance_os_prd.md`), GrainBridge 초기 기획서(`blueprint.md`) | 4 |
 | [`testimonials/`](testimonials/) | ③ 인물 증언 | 아직 없음 — 채울 것 | 0 |
 
 ## 이력서 주장 → 근거자료
@@ -23,6 +23,7 @@
 | 이력서 주장 | 근거자료 | 형태 | 실제 / 재구성 |
 |---|---|---|---|
 | APEX MY LIFE 대시보드·기록 입력·AI 대화 화면을 만들었다 | `screenshots/apex-my-life/*/main-dashboard.png`, `input-*.png`, `input-chat.png` | ④ 화면 캡처 | 실제 프로토타입 화면 |
+| 서비스 컨셉과 화면 흐름을 기획했다 | `documents/apex-my-life/precision_health_performance_os_prd.md` (5대 핵심 기능 구조) | 기획 문서 | 실제 기획서 |
 | 기록 입력에서 대시보드까지 화면 흐름 | `input-training.png` → `main-dashboard.png` → `main-performance.png` | ④ 화면 캡처 | 실제 프로토타입 화면 |
 | 파일럿 참여자 40명 중 29명이 4주 기록을 이어감 | (자료 없음) | ① 숫자 카드 | 가상 수치 |
 | GrainBridge 공개 개념 프로토타입 | `screenshots/grain-bridge/*` 전체 | ④ 화면 캡처 | 실제 공개 사이트 |
@@ -34,6 +35,7 @@
 
 ## 출처와 수집일
 
+- **APEX 기초 PRD**: 비공개 저장소 `wild-mental/apex-my-life`의 `precision_health_performance_os_prd.md`. 저장소 README 기준으로 요구사항 확정과 근거 검증 전 상태의 초안입니다.
 - **APEX MY LIFE 화면**: 비공개 저장소 `wild-mental/apex-my-life`의 `playboard/captures/` (2026-11-06 생성). 파일 이름은 `화면구역-화면이름.png`입니다(`main` 주요 화면, `input` 입력 화면, `states` 상태 화면).
 - **GrainBridge 화면**: https://grain-bridge.vercel.app 를 2026-12-09에 직접 캡처. 번호는 사이트 위에서 아래 순서입니다. `09`는 [기부하기] 모달, `10`은 `/principles` 페이지입니다.
 - **사진·데이터·문서**: 공개 저장소 `wild-mental/grain-bridge`의 `public/images/`, `src/data/`, `README.md`, `docs/`.
