@@ -7,5 +7,6 @@
 | 순서 | 날 | 주제 | 파일 |
 |---|---|---|---|
 | 01 | Day 1 · 2026-12-09 | 이력서 초안 텍스트 작성하기(업의 본질 · 의미 중심 포트폴리오 · 용어화) · 일화 발굴 Tip — 강한 일화로 셀프인터뷰 쿠셔닝하기 · 이해하기 쉬워야 한다(TMI 빼기) | [day1-01-anecdote-self-interview-cushioning.md](day1-01-anecdote-self-interview-cushioning.md) |
-| 02 | Day 1 · 2026-12-09 | 1.4 상품 서비스로서의 나 발굴하기(차별성 · 누구에게) · 메인 슬로건 추출 워밍업 — 가치 키워드, 초년생 슬로건 구조, 슬로건 예시 3건 | [day1-02-main-slogan-warmup-brainstorm.md](day1-02-main-slogan-warmup-brainstorm.md) |
+| 02 | Day 1 · 2026-12-09 | 1.4 상품 서비스로서의 나 발굴하기(차별성 · 누구에게) · 메인 슬로건 추출 워밍업 — 가치 키워드, 초년생 슬로건 구조 | [day1-02-main-slogan-warmup-brainstorm.md](day1-02-main-slogan-warmup-brainstorm.md) |
 | 03 | Day 1 · 2026-12-09 | 오후 오프닝 — 개인 브랜딩의 타게팅이 날카로워야 하는 이유 | [day1-03-afternoon-opening-sharp-targeting.md](day1-03-afternoon-opening-sharp-targeting.md) |
+| 04 | Day 1 · 2026-12-09 | 슬로건 뽑기 예시 — 수강생 3명의 키워드와 프로젝트에서 슬로건 유도하기 (02에서 분리) | [day1-04-slogan-extraction-cases.md](day1-04-slogan-extraction-cases.md) |
