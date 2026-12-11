@@ -358,6 +358,119 @@ section.s{padding:120px 0;position:relative}
 .bridge{margin-top:64px;padding-top:44px;border-top:1px solid rgba(255,255,255,.16);display:grid;grid-template-columns:1fr auto;gap:28px;align-items:end}
 .bridge p{font-family:var(--serif);font-weight:700;font-size:clamp(22px,2.6vw,32px);line-height:1.45}
 .bridge a{color:#fff;font-weight:700;text-decoration:none;border-bottom:1.5px solid rgba(255,255,255,.6);padding-bottom:3px;white-space:nowrap}
+/* 4 · T14 metric visualization storyboards */
+.vz-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.hloop{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:22px}
+.hpanel{background:#F6F8FB;border-radius:16px;padding:16px 18px 10px;color:var(--ink)}
+.hpanel header{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--ink-2)}
+.chip{font-weight:700;font-size:12.5px;padding:3px 10px;border-radius:999px;color:#fff}
+.chip.red{background:#C94444}.chip.green{background:#14995A}
+.hpanel svg{display:block;width:100%;height:auto;margin-top:6px}
+.hpanel .trk{fill:none;stroke:#E4E9F0;stroke-width:24;stroke-linejoin:round}
+.hpanel .trk-c{fill:none;stroke:#fff;stroke-width:2;stroke-dasharray:6 8}
+.hpanel .nx{font-size:12px;fill:#7A8698;text-anchor:middle;font-weight:700}
+.hpanel .gate{fill:none;stroke-width:5;stroke-linecap:round}
+.hpanel .vb{stroke-width:0}
+.hpanel .vt{font-size:13px;font-weight:700;fill:#fff;text-anchor:middle;font-family:var(--serif)}
+.hpanel .gn{font-size:12px;font-weight:700;fill:#33404F;text-anchor:middle}
+.hpanel .chute{fill:none;stroke-width:3;stroke-dasharray:5 5;stroke-linecap:round}
+.hpanel .wkt{font-size:16px;font-weight:700;text-anchor:middle;fill:#0E7A47;font-family:var(--serif)}
+.hpanel .wkt.bad{fill:#B33A3A}
+.hpanel .wd{stroke-width:2}
+.hpanel.before .gate{stroke:#C65A5A}.hpanel.before .vb{fill:#C65A5A}.hpanel.before .chute{stroke:#E39A9A}
+.hpanel.before .lp{fill:#9AA3AE}.hpanel.before .fl{fill:#D95C5C}
+.hpanel.before .wd.on{fill:#E7A3A3;stroke:#C65A5A}.hpanel.before .wd.off{fill:none;stroke:#C9B5B5;stroke-dasharray:3 3}
+.hpanel.after .gate{stroke:#14995A}.hpanel.after .vb{fill:#14995A}.hpanel.after .chute{stroke:#C9D3DD}
+.hpanel.after .lp{fill:#1DB86A}.hpanel.after .fl{fill:#9AA3AE}
+.hpanel.after .bub rect{fill:#E3F6EC;stroke:#1DB86A;stroke-width:1.2}.hpanel.after .bub circle{fill:#14995A}
+.hpanel.after .wd{fill:#1DB86A;stroke:#0E7A47;animation:wk 10s infinite}
+.hpanel.after .wd.a1{animation-delay:2.5s}.hpanel.after .wd.a2{animation-delay:5s}.hpanel.after .wd.a3{animation-delay:7.5s}
+@keyframes wk{0%{fill:#fff}3%{fill:#1DB86A}100%{fill:#1DB86A}}
+.hpanel figcaption{font-size:12.5px;color:var(--ink-2);margin:2px 0 4px}
+.vz-tag{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.iso{display:grid;grid-template-columns:repeat(10,16px);gap:4px 6px;margin-top:16px}
+.iso svg{width:16px;height:21px;fill:rgba(255,255,255,.15)}
+.iso svg.k1{fill:#9DB8E3}
+.iso svg.k2{transition:fill .25s ease var(--d)}
+.iso.in svg.k2{fill:#4FE39A;animation:jump .5s ease var(--d) both}
+@keyframes jump{0%{transform:none}45%{transform:translateY(-6px)}100%{transform:none}}
+.iso-lg{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:10px;font-size:12px;color:#C9D6EA}
+.iso-lg i{display:inline-block;width:9px;height:9px;border-radius:3px;margin-right:5px;vertical-align:0}
+.iso-lg .k1{background:#9DB8E3}.iso-lg .k2{background:#4FE39A}.iso-lg .k0{background:rgba(255,255,255,.2)}
+.iso-note{font-size:11.5px;color:#9DB8E3;margin-top:4px}
+.cal-pair{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:22px}
+.cal{margin:0;background:#fff;color:var(--ink);border-radius:16px;padding:16px 18px 18px;position:relative}
+.cal figcaption{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--ink-2);margin-bottom:12px}
+.cal-grid{display:grid;grid-template-columns:30px repeat(7,1fr);gap:4px}
+.cal-grid .dh{font-size:11.5px;font-weight:700;color:#7A8698;text-align:center}
+.cal-grid .wl{font-size:11px;font-weight:700;color:#7A8698;align-self:center}
+.cal-grid .d{position:relative;height:60px;border:1px solid #E6EBF2;border-radius:8px;background:#FAFBFD}
+.cal-grid .dn{position:absolute;left:5px;top:3px;font-size:10px;color:#A0AAB8}
+.cal-grid .pl{position:absolute;left:3px;top:3px;font-size:9.5px;font-weight:700;color:#fff;background:var(--blue);border-radius:5px;padding:1px 4px}
+.cal-grid .db{position:absolute;right:6px;top:6px;width:22px;height:11px;fill:#33404F}
+.cal-grid .d.miss .db{fill:#C9CFD8}
+.cal-grid .st{position:absolute;right:3px;bottom:3px;width:30px;height:30px;border:2px solid currentColor;border-radius:50%;display:grid;place-items:center;font-size:9.5px;font-weight:700;opacity:0;transform:rotate(-14deg) scale(1.9);transition:transform .35s cubic-bezier(.3,1.6,.5,1) calc(var(--i)*110ms),opacity .15s ease calc(var(--i)*110ms)}
+.cal-grid .star{position:absolute;right:7px;bottom:4px;font-size:22px;line-height:1;color:#F2B01E;opacity:0;transform:scale(2);transition:transform .35s cubic-bezier(.3,1.6,.5,1) calc(var(--i)*110ms),opacity .15s ease calc(var(--i)*110ms)}
+.cal.in .st{opacity:.92;transform:rotate(-14deg) scale(1)}
+.cal.in .star{opacity:1;transform:none}
+.cal.before .st{color:#B34A4A}.cal.after .st{color:#14995A}
+.cal.after .d.on{background:#F3FBF6;border-color:#CDEBD9}
+.cal .end{position:absolute;right:16px;top:14px;font-weight:700;font-size:13px;border-radius:999px;padding:4px 12px;opacity:0;transition:opacity .4s ease 2.6s}
+.cal.in .end{opacity:1}
+.cal.before .end{background:#FDECEC;color:#B33A3A}
+.cal.after .end{background:#14995A;color:#fff}
+.cal.before .d.gone{background:repeating-linear-gradient(135deg,#FBF3F3 0 6px,#fff 6px 12px);border-color:#F1D6D6}
+@media (max-width:900px){.hloop,.cal-pair{grid-template-columns:1fr}}
+@media (max-width:600px){.cal-grid{grid-template-columns:26px repeat(7,1fr);gap:3px}.cal-grid .d{height:50px}.cal-grid .dn{display:none}.cal-grid .pl{font-size:0;padding:1px 3px;top:2px;left:2px}.cal-grid .pl::before{content:"✓";font-size:9px}.cal-grid .db{width:16px;height:8px;right:3px;top:4px}.cal-grid .st{width:24px;height:24px;font-size:7.5px;left:calc(50% - 12px);right:auto;bottom:3px}.cal-grid .star{font-size:18px;right:calc(50% - 9px);bottom:5px}.cal .end{position:static;display:inline-block;margin-top:10px}.chip{white-space:nowrap}.cal figcaption,.hpanel header{flex-wrap:wrap}}
+/* 4 · impact of 4-week retention */
+.impact{margin-top:80px}
+.imp-head{max-width:880px}
+.imp-head .eyebrow{color:#9DB8E3}
+.imp-title{font-size:clamp(26px,3vw,38px);line-height:1.38;margin-top:12px;color:#fff}
+.imp-title em{font-style:normal;color:#8DECB6}
+.imp-lead{margin-top:14px;color:#C9D6EA;font-size:16.5px;max-width:780px}
+.chain{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:30px 0 24px}
+.chain span{border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:7px 15px;font-weight:700;font-size:14px;background:rgba(255,255,255,.06);color:#fff}
+.chain span.ns{background:#fff;color:var(--blue-deep);border-color:#fff}
+.chain i{font-style:normal;color:#9DB8E3;font-weight:700}
+.imp-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch}
+.imp{background:#fff;color:var(--ink);border-radius:16px;padding:28px 28px 26px;display:flex;flex-direction:column}
+.imp-k{align-self:flex-start;font-size:12.5px;font-weight:700;letter-spacing:.08em;padding:4px 11px;border-radius:999px}
+.imp.cust .imp-k{background:#E3F6EC;color:#0E7A47}
+.imp.biz .imp-k{background:var(--blue-soft);color:var(--blue)}
+.imp h4{font-family:var(--serif);font-size:22px;line-height:1.42;margin:12px 0 0;color:var(--blue-deep)}
+.imp ul{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}
+.imp ul li{padding-left:18px;position:relative;font-size:14.5px;color:var(--ink-2)}
+.imp ul li::before{content:"";position:absolute;left:0;top:.5em;width:8px;height:8px;border-radius:50%;background:#1DB86A}
+.imp li b{display:block;color:var(--ink);font-size:15.5px;margin-bottom:1px}
+.ccase{margin:22px 0 0;border:1px solid #CDEBD9;background:#F4FBF7;border-radius:12px;padding:16px 18px;margin-top:auto}
+.imp.cust ul{margin-bottom:22px}
+.ccase-top{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.ccase-top .av{width:38px;height:38px;border-radius:50%;background:#14995A;color:#fff;display:grid;place-items:center;font-weight:700;flex:none}
+.ccase-top b{display:block;font-size:14.5px}
+.ccase-top small{color:var(--ink-2);font-size:12.5px}
+.ccase-top .tag{margin-left:auto}
+.ccase-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+.ccase-stats div{background:#fff;border:1px solid #DDEFE5;border-radius:8px;padding:8px 10px}
+.ccase-stats small{display:block;font-size:11.5px;color:var(--ink-2)}
+.ccase-stats b{font-family:var(--serif);font-size:20px;color:#0E7A47;white-space:nowrap}
+.ccase blockquote{margin:12px 0 0;font-family:var(--serif);font-size:15.5px;line-height:1.6;color:var(--ink)}
+.biz-list{list-style:none;margin:18px 0 22px;padding:0;display:grid;gap:14px}
+.biz-list li{display:grid;grid-template-columns:40px 1fr;gap:12px;align-items:start;font-size:14.5px;color:var(--ink-2)}
+.biz-list i{font-style:normal;width:40px;height:40px;border-radius:10px;background:var(--blue-soft);color:var(--blue);display:grid;place-items:center;font-weight:700;font-size:17px}
+.weeks{margin-top:auto;border:1px solid var(--line);background:var(--mist);border-radius:12px;padding:14px 16px;display:grid;grid-template-columns:auto 1fr;gap:6px 16px;align-items:center}
+.weeks .wk{display:grid;grid-template-columns:repeat(7,14px);gap:5px}
+.weeks .wk i{width:14px;height:14px;border-radius:4px;background:#DCE3EE}
+.weeks .wk i.on{background:var(--blue)}
+.weeks .wl{font-size:11px;color:var(--ink-2);font-weight:700}
+.weeks p{grid-column:1/-1;margin-top:6px;font-size:13px;color:var(--ink-2)}
+.weeks p b{color:var(--ink)}
+.mc-head{margin-top:72px}
+.mc-head h3{font-family:var(--sans);font-size:20px;font-weight:700;color:#fff}
+.mc-head p{margin-top:6px;color:#C9D6EA;font-size:15px}
+.mc-head + .mcards{margin-top:22px}
+@media (max-width:900px){.imp-grid{grid-template-columns:1fr}.imp{padding:22px 20px}.ccase-stats b{font-size:17px}}
+@media (max-width:600px){.ccase-stats{grid-template-columns:1fr}.ccase-stats div{display:flex;justify-content:space-between;align-items:baseline}.chain{gap:6px}.chain span{font-size:13px;padding:6px 12px}}
 @media (max-width:900px){.mcards{grid-template-columns:1fr}.bridge{grid-template-columns:1fr}.bridge a{white-space:normal}}
 
 /* ───────── 5 work ───────── */
@@ -416,6 +529,7 @@ footer ul{margin:6px 0 0;padding-left:18px}
   .tree{grid-template-columns:1fr;gap:4px}.tree .arr{transform:rotate(90deg)}
 }
 @media (prefers-reduced-motion:reduce){
+  .iso svg,.cal-grid .st,.cal-grid .star,.cal .end,.hpanel .wd{transition:none!important;animation:none!important}
   html{scroll-behavior:auto}
   .tl-step{opacity:1;transform:none;transition:none}
   .detail,.scr,.cap,.device{transition:none}
@@ -639,6 +753,10 @@ footer ul{margin:6px 0 0;padding-left:18px}
 
 <!-- ═════════ 4 · 에이전틱 UX ═════════ -->
 <section class="s on-dark" id="agentic" aria-labelledby="h-agentic">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="ppl" viewBox="0 0 12 16"><circle cx="6" cy="3.6" r="3.2"/><path d="M1.2 16v-5.2C1.2 8.4 3.3 7.4 6 7.4s4.8 1 4.8 3.4V16z"/></symbol>
+  <symbol id="dbl" viewBox="0 0 24 12"><rect x="0" y="2" width="4" height="8" rx="1"/><rect x="4" y="0" width="3" height="12" rx="1"/><rect x="7" y="5" width="10" height="2"/><rect x="17" y="0" width="3" height="12" rx="1"/><rect x="20" y="2" width="4" height="8" rx="1"/></symbol>
+</defs></svg>
   <div class="wrap">
     <aside class="memo">
       <span class="q">④ 청자의 질문 — "지금 시대의 차별점은?"</span>
@@ -780,33 +898,104 @@ footer ul{margin:6px 0 0;padding-left:18px}
   </div>
 
   <div class="wrap">
+    <div class="impact" id="impact">
+      <aside class="memo">
+        <span class="q">④-2 청자의 질문 — "그래서 4주가 왜 중요한가?"</span>
+        <div class="row"><span><b>계층</b> 능력 → 가치</span><span><b>근거 형태</b> 지표 연결 사슬 · ③ 고객 대표 사례(재구성) · 주간 리듬 4주 패턴</span></div>
+        <div class="row"><span><b>남길 인상</b> 지표를 고객 성과와 사업 성과로 번역하는 사람</span></div>
+      </aside>
+      <div class="imp-head">
+        <p class="eyebrow">변화가 만든 결과 · 북극성 지표</p>
+        <h3 class="imp-title">활성 사용자 평균 리텐션 <em>4주</em> 달성,<br>운동이 습관이 되고 서비스가 사업이 되는 선</h3>
+        <p class="imp-lead">혼자 하는 운동은 첫 몇 주 안에 기록이 끊기기 쉽습니다. 입력 부담을 에이전트가 덜어 주자 활성 사용자가 평균 4주를 이어 갔고, 그 4주가 고객과 플랫폼 양쪽에 같은 방향의 결과를 만들었습니다.</p>
+      </div>
+      <div class="chain" aria-label="지표 연결">
+        <span>고객 활동 지표 3종 30% 이상 개선</span><i>→</i><span class="ns">활성 사용자 평균 리텐션 4주</span><i>→</i><span>고객 임팩트</span><i>+</i><span>비즈니스 임팩트</span>
+      </div>
+      <div class="imp-grid">
+        <article class="imp cust">
+          <span class="imp-k">고객 임팩트</span>
+          <h4>4주는 운동이 '기록'에서<br>'성과'로 바뀌는 시간입니다</h4>
+          <ul>
+            <li><b>리듬이 몸에 붙습니다</b>같은 요일 · 같은 루틴을 네 번 반복하며 주간 운동 리듬이 자리를 잡습니다.</li>
+            <li><b>변화가 숫자로 보입니다</b>4주치 부하 · 체성분 · 수면 기록이 쌓여 "늘었다 · 줄었다"를 처음으로 비교할 수 있습니다.</li>
+            <li><b>다음 계획을 스스로 세웁니다</b>지난 기록을 돌아보고 다음 주 부하를 정하는 회고가 습관이 됩니다.</li>
+          </ul>
+          <figure class="ccase">
+            <div class="ccase-top"><span class="av" aria-hidden="true">J</span><div><b>고객 대표 사례 · 퇴근 후 운동하는 30대 직장인</b><small>파일럿 참여 4주 · 하체 근력 목표</small></div><span class="tag recon">재구성 · 가상 사례</span></div>
+            <div class="ccase-stats">
+              <div><small>스쿼트 작업 중량</small><b>80 → 95kg</b></div>
+              <div><small>주간 운동 기록</small><b>평균 3.5회</b></div>
+              <div><small>기록이 빠진 운동일</small><b>0일</b></div>
+            </div>
+            <blockquote>"폼을 채울 땐 사흘 만에 그만뒀는데, 한 줄로 말하니 빠뜨리는 날이 없었어요."</blockquote>
+          </figure>
+        </article>
+        <article class="imp biz">
+          <span class="imp-k">비즈니스 임팩트</span>
+          <h4>4주를 넘긴 사용자가<br>플랫폼의 수익과 데이터를 만듭니다</h4>
+          <ol class="biz-list">
+            <li><i aria-hidden="true">₩</i><div><b>플랫폼 수익성</b>4주를 넘긴 사용자는 호스팅 · 코칭 같은 유료 서비스의 실제 후보가 됩니다. 리텐션이 한 주 늘 때마다 고객 생애 가치(LTV)도 함께 늡니다.</div></li>
+            <li><i aria-hidden="true">⇄</i><div><b>관련 서비스 이용률 확대</b>운동 기록으로 들어온 사용자가 식사 · 회복 · 연구 화면까지 넓혀 씁니다. 대화창 하나가 모든 화면의 입구가 됩니다.</div></li>
+            <li><i aria-hidden="true">▦</i><div><b>사용자 데이터의 충분한 패턴 확보</b>주간 리듬이 네 번 반복되어야 개인별 요일 · 강도 · 회복 패턴이 보입니다. 개인화 추천과 코칭을 설계할 수 있는 최소 단위입니다.</div></li>
+          </ol>
+          <div class="weeks" aria-label="4주 동안의 운동 기록 패턴 예시">
+            <span class="wl">1주</span><span class="wk"><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i></span><span class="wl">2주</span><span class="wk"><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i></span><span class="wl">3주</span><span class="wk"><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i></span><span class="wl">4주</span><span class="wk"><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i></span>
+            <p><b>4주 = 주간 리듬 4회 반복.</b> 한 주만으로는 우연, 네 주가 쌓이면 그 사람의 패턴입니다.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <div class="mc-head">
+      <h3>이 4주를 만든 고객 활동 지표 3가지</h3>
+      <p>한 주의 습관 고리에는 관문이 세 개 있습니다. 관문을 통과한 사람만 다음 주로 넘어가고, 네 바퀴를 돌면 4주가 됩니다.</p>
+    </div>
+    <aside class="memo" style="margin-top:22px">
+      <span class="q">기획 메모 — 지표 시각화 (T14 · 권장 조합)</span>
+      지금은 위치와 흐름을 보여 주는 스토리보드입니다. 최종은 고객 대표 사례 'J'를 주인공으로 한 카툰형 일러스트 · 애니메이션으로 바꿉니다. ① 습관 고리(본문 메인) → ② 100명 픽토그램(지표 카드) → ③ 4주 캘린더 도장판(임팩트와의 다리). 쇼츠 · 썸네일용 물병 수위와 오프닝 컷은 사이트 밖에서 씁니다.
+    </aside>
+    <div class="hloop">
+      <figure class="hpanel before" style="margin:0"><header><span class="chip red">전 · 입력 폼</span>관문마다 미끄러져 나갑니다</header><svg viewBox="0 0 520 300" role="img" aria-label="전 — 한 주 습관 고리: 계획 51% · 그날 기록 46% · 주말 회고 22%"><path d="M90 220 H430 A70 70 0 0 0 430 80 H90 A70 70 0 0 0 90 220" class="trk"/><path d="M90 220 H430 A70 70 0 0 0 430 80 H90 A70 70 0 0 0 90 220" class="trk-c"/><text x="260" y="58" class="nx">다음 주로 다시 ↺</text><path d="M164 230 Q184 238 194 300" class="chute"/><path d="M135 236 V207 Q150 192 165 207 V236" class="gate"/><rect x="120" y="140" width="60" height="22" rx="11" class="vb"/><text x="150" y="156" class="vt">51%</text><text x="150" y="179" class="gn">① 계획 세우기</text><path d="M274 230 Q294 238 304 300" class="chute"/><path d="M245 236 V207 Q260 192 275 207 V236" class="gate"/><rect x="230" y="140" width="60" height="22" rx="11" class="vb"/><text x="260" y="156" class="vt">46%</text><text x="260" y="179" class="gn">② 그날 기록</text><path d="M384 230 Q404 238 414 300" class="chute"/><path d="M355 236 V207 Q370 192 385 207 V236" class="gate"/><rect x="340" y="140" width="60" height="22" rx="11" class="vb"/><text x="370" y="156" class="vt">22%</text><text x="370" y="179" class="gn">③ 주말 회고</text><text x="260" y="104" class="wkt bad">3주째 멈춤</text><circle cx="227" cy="122" r="7" class="wd on"/><circle cx="249" cy="122" r="7" class="wd on"/><circle cx="271" cy="122" r="7" class="wd off"/><circle cx="293" cy="122" r="7" class="wd off"/><g><use href="#ppl" x="-7" y="-19" width="14" height="19" class="lp"/><animateMotion dur="10s" repeatCount="indefinite" begin="-0.00s" path="M90 220 H430 A70 70 0 0 0 430 80 H90 A70 70 0 0 0 90 220"/></g><g><use href="#ppl" x="-7" y="-19" width="14" height="19" class="lp"/><animateMotion dur="10s" repeatCount="indefinite" begin="-5.00s" path="M90 220 H430 A70 70 0 0 0 430 80 H90 A70 70 0 0 0 90 220"/></g><g opacity="0"><use href="#ppl" x="-7" y="-19" width="14" height="19" class="fl"/><animateMotion dur="10s" repeatCount="indefinite" begin="-0.0s" path="M90 220 H164 Q184 238 194 300" keyPoints="0;1;1" keyTimes="0;0.138;1" calcMode="linear"/><animate attributeName="opacity" dur="10s" repeatCount="indefinite" begin="-0.0s" values="1;1;0;0" keyTimes="0;0.117;0.138;1"/></g><g opacity="0"><use href="#ppl" x="-7" y="-19" width="14" height="19" class="fl"/><animateMotion dur="10s" repeatCount="indefinite" begin="-3.3s" path="M90 220 H274 Q294 238 304 300" keyPoints="0;1;1" keyTimes="0;0.236;1" calcMode="linear"/><animate attributeName="opacity" dur="10s" repeatCount="indefinite" begin="-3.3s" values="1;1;0;0" keyTimes="0;0.200;0.236;1"/></g><g opacity="0"><use href="#ppl" x="-7" y="-19" width="14" height="19" class="fl"/><animateMotion dur="10s" repeatCount="indefinite" begin="-6.6s" path="M90 220 H384 Q404 238 414 300" keyPoints="0;1;1" keyTimes="0;0.334;1" calcMode="linear"/><animate attributeName="opacity" dur="10s" repeatCount="indefinite" begin="-6.6s" values="1;1;0;0" keyTimes="0;0.284;0.334;1"/></g></svg></figure>
+      <figure class="hpanel after" style="margin:0"><header><span class="chip green">후 · 에이전트 UX</span>말 한 줄이 손잡이가 됩니다</header><svg viewBox="0 0 520 300" role="img" aria-label="후 — 한 주 습관 고리: 계획 72% · 그날 기록 63% · 주말 회고 31%"><path d="M90 220 H430 A70 70 0 0 0 430 80 H90 A70 70 0 0 0 90 220" class="trk"/><path d="M90 220 H430 A70 70 0 0 0 430 80 H90 A70 70 0 0 0 90 220" class="trk-c"/><text x="260" y="58" class="nx">다음 주로 다시 ↺</text><path d="M135 236 V207 Q150 192 165 207 V236" class="gate"/><rect x="120" y="140" width="60" height="22" rx="11" class="vb"/><text x="150" y="156" class="vt">72%</text><text x="150" y="179" class="gn">① 계획 세우기</text><g class="bub"><rect x="166" y="189" width="26" height="15" rx="7"/><circle cx="173" cy="196.5" r="1.6"/><circle cx="179" cy="196.5" r="1.6"/><circle cx="185" cy="196.5" r="1.6"/></g><path d="M245 236 V207 Q260 192 275 207 V236" class="gate"/><rect x="230" y="140" width="60" height="22" rx="11" class="vb"/><text x="260" y="156" class="vt">63%</text><text x="260" y="179" class="gn">② 그날 기록</text><g class="bub"><rect x="276" y="189" width="26" height="15" rx="7"/><circle cx="283" cy="196.5" r="1.6"/><circle cx="289" cy="196.5" r="1.6"/><circle cx="295" cy="196.5" r="1.6"/></g><path d="M384 230 Q404 238 414 300" class="chute"/><path d="M355 236 V207 Q370 192 385 207 V236" class="gate"/><rect x="340" y="140" width="60" height="22" rx="11" class="vb"/><text x="370" y="156" class="vt">31%</text><text x="370" y="179" class="gn">③ 주말 회고</text><g class="bub"><rect x="386" y="189" width="26" height="15" rx="7"/><circle cx="393" cy="196.5" r="1.6"/><circle cx="399" cy="196.5" r="1.6"/><circle cx="405" cy="196.5" r="1.6"/></g><text x="260" y="104" class="wkt">4주 연속</text><circle cx="227" cy="122" r="7" class="wd on a0"/><circle cx="249" cy="122" r="7" class="wd on a1"/><circle cx="271" cy="122" r="7" class="wd on a2"/><circle cx="293" cy="122" r="7" class="wd on a3"/><g><use href="#ppl" x="-7" y="-19" width="14" height="19" class="lp"/><animateMotion dur="10s" repeatCount="indefinite" begin="-0.00s" path="M90 220 H430 A70 70 0 0 0 430 80 H90 A70 70 0 0 0 90 220"/></g><g><use href="#ppl" x="-7" y="-19" width="14" height="19" class="lp"/><animateMotion dur="10s" repeatCount="indefinite" begin="-1.67s" path="M90 220 H430 A70 70 0 0 0 430 80 H90 A70 70 0 0 0 90 220"/></g><g><use href="#ppl" x="-7" y="-19" width="14" height="19" class="lp"/><animateMotion dur="10s" repeatCount="indefinite" begin="-3.33s" path="M90 220 H430 A70 70 0 0 0 430 80 H90 A70 70 0 0 0 90 220"/></g><g><use href="#ppl" x="-7" y="-19" width="14" height="19" class="lp"/><animateMotion dur="10s" repeatCount="indefinite" begin="-5.00s" path="M90 220 H430 A70 70 0 0 0 430 80 H90 A70 70 0 0 0 90 220"/></g><g><use href="#ppl" x="-7" y="-19" width="14" height="19" class="lp"/><animateMotion dur="10s" repeatCount="indefinite" begin="-6.67s" path="M90 220 H430 A70 70 0 0 0 430 80 H90 A70 70 0 0 0 90 220"/></g><g><use href="#ppl" x="-7" y="-19" width="14" height="19" class="lp"/><animateMotion dur="10s" repeatCount="indefinite" begin="-8.33s" path="M90 220 H430 A70 70 0 0 0 430 80 H90 A70 70 0 0 0 90 220"/></g><g opacity="0"><use href="#ppl" x="-7" y="-19" width="14" height="19" class="fl"/><animateMotion dur="10s" repeatCount="indefinite" begin="-6.5s" path="M90 220 H384 Q404 238 414 300" keyPoints="0;1;1" keyTimes="0;0.334;1" calcMode="linear"/><animate attributeName="opacity" dur="10s" repeatCount="indefinite" begin="-6.5s" values="1;1;0;0" keyTimes="0;0.284;0.334;1"/></g></svg></figure>
+    </div>
+    <div class="vz-tag"><span class="tag gen">일러스트 자리 · 스토리보드 — 습관 고리</span><span class="tag recon">재구성 · 파일럿 가상 수치</span></div>
     <div class="mcards" id="mcards">
       <article class="mcard">
         <h3>운동 계획 수립 완료율</h3>
         <div class="pair"><div class="v before"><small>입력 폼</small><b>51%</b></div><span class="arrow">→</span><div class="v"><small>에이전트 UX</small><b>72%</b></div></div>
-        <div class="pbar"><i class="b1" style="width:51%"></i><i class="b2" data-w="72%" style="width:51%"></i></div>
+        <div class="iso" data-b="51" data-a="72" role="img" aria-label="100명당 51명에서 72명으로"></div>
         <span class="lift">+41% 개선</span>
         <p class="mdef"><span class="tag recon">재구성 · 파일럿 가상 수치</span><br>APEX MY BODY 파일럿 40명 · 4주 · 주간 운동 계획을 세우기 시작한 사람 중 끝까지 저장한 비율</p>
       </article>
       <article class="mcard">
         <h3>운동 수행 당일 기록율</h3>
         <div class="pair"><div class="v before"><small>입력 폼</small><b>46%</b></div><span class="arrow">→</span><div class="v"><small>에이전트 UX</small><b>63%</b></div></div>
-        <div class="pbar"><i class="b1" style="width:46%"></i><i class="b2" data-w="63%" style="width:46%"></i></div>
+        <div class="iso" data-b="46" data-a="63" role="img" aria-label="100명당 46명에서 63명으로"></div>
         <span class="lift">+37% 개선</span>
         <p class="mdef"><span class="tag recon">재구성 · 파일럿 가상 수치</span><br>APEX MY BODY 파일럿 40명 · 4주 · 운동한 날 중 그날 안에 기록을 남긴 비율</p>
       </article>
       <article class="mcard">
         <h3>운동기록 캘린더 기반 회고 수행율</h3>
         <div class="pair"><div class="v before"><small>입력 폼</small><b>22%</b></div><span class="arrow">→</span><div class="v"><small>에이전트 UX</small><b>31%</b></div></div>
-        <div class="pbar"><i class="b1" style="width:22%"></i><i class="b2" data-w="31%" style="width:22%"></i></div>
+        <div class="iso" data-b="22" data-a="31" role="img" aria-label="100명당 22명에서 31명으로"></div>
         <span class="lift">+41% 개선</span>
         <p class="mdef"><span class="tag recon">재구성 · 파일럿 가상 수치</span><br>APEX MY BODY 파일럿 40명 · 4주 · 한 주에 한 번 이상 캘린더에서 지난 기록을 돌아본 사람의 비율</p>
       </article>
     </div>
     <aside class="memo" style="margin-top:20px">
       <span class="q">기획 메모 — 지표 카드 값</span>
-      세 지표 모두 "30% 이상 개선"(T13). 카드의 짝 값은 프로토타입 자리값이며, 개선 폭을 상대 비율(%)로 볼지 %포인트로 볼지는 아직 정하지 않았습니다.
+      세 지표 모두 "30% 이상 개선"(T13). 카드의 짝 값은 프로토타입 자리값이며, 개선 폭을 상대 비율(%)로 볼지 %포인트로 볼지는 아직 정하지 않았습니다. 막대 대신 100명 픽토그램 광장(T14 전략 2)으로 바꿨습니다. 파일럿 40명의 비율을 100명당으로 환산해 보여 줍니다.
     </aside>
+    <div class="mc-head">
+      <h3>'J'의 4주, 달력으로 보면</h3>
+      <p>같은 사람의 4주를 입력 폼 시절과 에이전트 UX로 나란히 놓았습니다. 운동한 날마다 기록 도장이, 주말마다 회고 별이 붙습니다.</p>
+    </div>
+    <div class="cal-pair" id="calPair">
+      <figure class="cal before"><figcaption><span class="chip red">전 · 입력 폼</span>기록이 먼저 끊기고, 운동도 따라 끊깁니다</figcaption><div class="cal-grid" data-k="before" aria-label="전: 운동 7일 중 3일만 그날 기록, 회고 0회, 3주째 멈춤"></div><span class="end">3주째 멈춤</span></figure>
+      <figure class="cal after"><figcaption><span class="chip green">후 · 에이전트 UX</span>운동한 날은 모두 그날 기록됩니다</figcaption><div class="cal-grid" data-k="after" aria-label="후: 운동 14일 모두 그날 기록, 매주 계획과 회고, 4주 달성"></div><span class="end">4주 달성</span></figure>
+    </div>
+    <div class="vz-tag"><span class="tag gen">일러스트 자리 · 스토리보드 — 4주 캘린더 도장판</span><span class="tag recon">재구성 · 가상 사례</span></div>
     <div class="bridge">
       <p>고정된 UI에 의존하지 않는 UX로<br>사용성 지표 전방위 개선 효과 도출</p>
       <a href="#cases">3번 사례의 북극성 지표 — 활성 사용자 평균 리텐션 기간 4주 달성 ↑</a>
@@ -1046,9 +1235,51 @@ footer ul{margin:6px 0 0;padding-left:18px}
   };
   if (reduce) { scrolly.classList.add('static'); fitZoom(); } else setStep(0);
 
+  /* 4 · T14 storyboards: isotype + calendar */
+  document.querySelectorAll('.iso').forEach(el => {
+    const b = +el.dataset.b, a = +el.dataset.a; let h = '';
+    for (let k = 0; k < 100; k++) {
+      const c = k < b ? 'k1' : k < a ? 'k2' : 'k0';
+      h += `<svg class="${c}" style="--d:${Math.max(k - b, 0) * 45}ms" viewBox="0 0 12 16" aria-hidden="true"><use href="#ppl"/></svg>`;
+    }
+    el.innerHTML = h;
+    el.insertAdjacentHTML('afterend', `<div class="iso-lg"><span><i class="k1"></i>원래 해낸 사람 ${b}명</span><span><i class="k2"></i>새로 해낸 사람 +${a - b}명</span><span><i class="k0"></i>아직 못 한 사람</span></div><p class="iso-note">파일럿 비율을 100명당으로 환산</p>`);
+  });
+  const CAL = {
+    before: [['PS','','S','','W','',''], ['W','','','W','','',''], ['','W','','','','',''], ['','','','','','','']],
+    after:  [['PS','','S','','S','S','R'], ['PS','','S','','S','','R'], ['PS','','S','','S','S','R'], ['PS','','S','','S','','R']]
+  };
+  document.querySelectorAll('.cal-grid').forEach(g => {
+    let h = '<span></span>' + '월화수목금토일'.split('').map(d => `<span class="dh">${d}</span>`).join(''), n = 0, day = 1;
+    CAL[g.dataset.k].forEach((w, wi) => {
+      h += `<span class="wl">${wi + 1}주</span>`;
+      const gone = g.dataset.k === 'before' && wi >= 2 && w.join('') === '';
+      w.forEach(c => {
+        const work = /[SW]/.test(c);
+        let cell = c.includes('P') ? (day++, '<span class="pl">계획 ✓</span>') : `<span class="dn">${day++}</span>`;
+        if (work) cell += '<svg class="db" viewBox="0 0 24 12" aria-hidden="true"><use href="#dbl"/></svg>';
+        if (c.includes('S')) cell += `<span class="st" style="--i:${n++}">기록</span>`;
+        if (c.includes('R')) cell += `<span class="star" style="--i:${n++}">★</span>`;
+        h += `<div class="d${work ? ' on' : ''}${c.includes('W') ? ' miss' : ''}${gone ? ' gone' : ''}">${cell}</div>`;
+      });
+    });
+    g.innerHTML = h;
+  });
+  const calPair = document.getElementById('calPair');
+  if (reduce) {
+    document.querySelectorAll('.iso').forEach(x => x.classList.add('in'));
+    calPair.querySelectorAll('.cal').forEach(x => x.classList.add('in'));
+    document.querySelectorAll('.hpanel svg').forEach(x => x.pauseAnimations && x.pauseAnimations());
+  } else {
+    const cio = new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting) { e.target.querySelectorAll('.cal').forEach(x => x.classList.add('in')); cio.unobserve(e.target); }
+    }), { threshold: 0.35 });
+    cio.observe(calPair);
+  }
+
   /* 4 · metric bars grow */
   const mio = new IntersectionObserver(es => es.forEach(e => {
-    if (e.isIntersecting) { e.target.querySelectorAll('.b2').forEach(b => b.style.width = b.dataset.w); mio.unobserve(e.target); }
+    if (e.isIntersecting) { e.target.querySelectorAll('.b2').forEach(b => b.style.width = b.dataset.w); e.target.querySelectorAll('.iso').forEach(x => x.classList.add('in')); mio.unobserve(e.target); }
   }), { threshold: 0.4 });
   mio.observe(document.getElementById('mcards'));
 
