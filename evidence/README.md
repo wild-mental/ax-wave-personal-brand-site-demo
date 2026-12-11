@@ -25,7 +25,7 @@
 | APEX MY LIFE 대시보드·기록 입력·AI 대화 화면을 만들었다 | `screenshots/apex-my-life/*/main-dashboard.png`, `input-*.png`, `input-chat.png` | ④ 화면 캡처 | 실제 프로토타입 화면 |
 | 서비스 컨셉과 화면 흐름을 기획했다 | `documents/apex-my-life/precision_health_performance_os_prd.md` (5대 핵심 기능 구조) | 기획 문서 | 실제 기획서 |
 | 기록 입력에서 대시보드까지 화면 흐름 | `input-training.png` → `main-dashboard.png` → `main-performance.png` | ④ 화면 캡처 | 실제 프로토타입 화면 |
-| 파일럿 참여자 40명 중 29명이 4주 기록을 이어감 | (자료 없음) | ① 숫자 카드 | 가상 수치 |
+| 활성 사용자 평균 리텐션 기간 4주 달성 (이력서 원문: 파일럿 참여자 40명 중 29명이 4주 기록을 이어감) | (자료 없음) | ① 숫자 카드 | 가상 수치 |
 | GrainBridge 공개 개념 프로토타입 | `screenshots/grain-bridge/*` 전체 | ④ 화면 캡처 | 실제 공개 사이트 |
 | 지역별 물량·수요·운송 조건 비교 화면 | `06-dashboard.png`, `07-match-and-donate.png`, `09-donation-modal.png` | ④ 화면 캡처 | 화면은 실제, 운송 건 값은 예시 |
 | 막는 것은 곡물이 아니라 운송비 (문제정의) | `05-need.png`, `data/key-numbers.md`의 IPC 3+ 추이 | ② 수치 그래프 | GRFC 공개 통계 (실제) |

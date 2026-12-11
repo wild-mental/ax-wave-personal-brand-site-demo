@@ -78,10 +78,11 @@ body.memo-off .memo,body.memo-off .rail{display:none}
 .who b{font-family:var(--serif);font-size:22px;opacity:1;margin-right:10px}
 .hero h1{font-size:clamp(34px,4.6vw,58px);letter-spacing:-.01em}
 .chip-row{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:28px}
-.mchip{display:inline-flex;align-items:baseline;gap:10px;background:var(--amber);color:#2A1A00;border-radius:10px;padding:10px 16px;font-weight:700}
-.mchip strong{font-size:24px;font-family:var(--serif)}
+.mchip{display:inline-flex;align-items:baseline;gap:8px;background:var(--amber);color:#2A1A00;border-radius:10px;padding:10px 16px;font-weight:700}
+.mchip strong{font-size:26px;font-family:var(--serif);line-height:1}
 .mchip em{font-style:normal;font-size:11px;font-weight:700;background:rgba(255,255,255,.55);padding:2px 7px;border-radius:999px}
-.chip-row .note{font-size:13px;opacity:.75}
+.chip-row .note{font-size:13px;opacity:.85;line-height:1.5}
+.chip-row .note b{opacity:1}
 .stats{display:grid;grid-template-columns:repeat(3,max-content);justify-content:start;gap:0;margin-top:56px;border-top:1px solid rgba(255,255,255,.22)}
 .stats div{white-space:nowrap;padding:18px 40px 0 0;margin-right:40px;border-right:1px solid rgba(255,255,255,.16)}
 .stats div:last-child{border-right:0}
@@ -148,7 +149,7 @@ section.s{padding:120px 0;position:relative}
 .shot{position:relative;aspect-ratio:16/10;background:#EEF1F5;border-bottom:1px solid var(--line);overflow:hidden}
 .shot .tag.gen{position:absolute;left:12px;bottom:12px;z-index:3;background:rgba(255,255,255,.94)}
 .case-body{padding:26px 28px 28px}
-.case-body .svc{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.case-body .svc{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
 .case-body h3{font-size:24px;color:var(--blue)}
 .case-body .prob{margin-top:10px;color:var(--ink-2);font-size:15px}
 .ns{margin-top:18px;display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:12px;background:var(--blue-soft)}
@@ -424,8 +425,8 @@ footer ul{margin:6px 0 0;padding-left:18px}
         <p class="who"><b>백유림</b>서비스 사업 전략기획 · 브릿지웰 대표</p>
         <h1 id="h-hero">서비스의 처음과 끝을<br>써 본 사람이,<br>첫 지표부터 설계합니다</h1>
         <div class="chip-row">
-          <span class="mchip"><strong>29/40</strong> 4주 기록 유지 — 직접 설계한 북극성 지표 <em>재구성</em></span>
-          <span class="note">APEX MY BODY 파일럿 참여자 중 4주 기록을 이어 간 사람</span>
+          <span class="mchip">활성 사용자 평균 리텐션 기간 <strong>4주</strong> 달성 <em>재구성</em></span>
+          <span class="note"><b>APEX MY BODY</b> — AI 에이전트 기반 오픈소스 헬스케어 솔루션<br>직접 설계한 북극성 지표 · 파일럿 기준</span>
         </div>
         <div class="stats" aria-label="경력 요약">
           <div><b>2017년부터</b><span>서비스 현장과 기획</span></div>
@@ -487,7 +488,7 @@ footer ul{margin:6px 0 0;padding-left:18px}
         <h3>브릿지웰</h3>
         <p class="when">AI 서비스 창업 · 대표 · 2024–현재</p>
         <p class="did">APEX MY BODY와 GrainBridge, 두 서비스를 문제 정의부터 공개 프로토타입까지 만들었습니다.</p>
-        <p class="learned"><b>그때 배운 지표</b>출시 전에 북극성 지표부터 정한다 — 4주 기록 유지, 운송 건 모금률.</p>
+        <p class="learned"><b>그때 배운 지표</b>출시 전에 북극성 지표부터 정한다 — 활성 사용자 평균 리텐션 기간, 운송 건 모금률.</p>
       </li>
     </ol>
   </div>
@@ -533,16 +534,16 @@ footer ul{margin:6px 0 0;padding-left:18px}
           </div>
         </div>
         <div class="case-body">
-          <div class="svc"><h3>APEX MY BODY</h3><span class="tag">AI 기록 · 코칭 보드</span></div>
+          <div class="svc"><h3>APEX MY BODY</h3><span class="tag">AI 에이전트 기반 오픈소스 헬스케어 솔루션</span></div>
           <p class="prob"><b>문제</b> — PT는 비싸고, 혼자 하는 운동은 기록이 흩어져 무엇을 고칠지 모릅니다.</p>
-          <div class="ns"><span class="big">29/40</span><span class="lbl"><b>북극성 지표 · 4주 기록 유지</b>파일럿 참여자 40명 중 4주 기록을 이어 간 사람 <span class="tag recon">재구성</span></span></div>
+          <div class="ns"><span class="big">4주</span><span class="lbl"><b>북극성 지표 · 활성 사용자 평균 리텐션 기간 4주 달성</b>파일럿에서 활성 사용자가 기록을 이어 간 평균 기간 <span class="tag recon">재구성</span></span></div>
           <div class="case-act">
             <button class="more" aria-expanded="false" aria-controls="d-apex">자세히</button>
             <a class="ext" href="https://apex-my-life.vercel.app/" target="_blank" rel="noopener">실제 화면 보기 ↗</a>
           </div>
           <div class="detail" id="d-apex"><div>
             <div class="tree" aria-label="APEX MY BODY 지표 트리">
-              <div class="col"><h4>북극성 지표</h4><div class="node">4주 기록 유지율</div></div>
+              <div class="col"><h4>북극성 지표</h4><div class="node">활성 사용자 평균 리텐션 기간</div></div>
               <div class="arr">→</div>
               <div class="col"><h4>입력 지표</h4><div class="node">주당 기록한 날 수</div><div class="node">한 줄 기록 완료율</div><div class="node">대시보드 재방문</div></div>
               <div class="arr">→</div>
@@ -607,7 +608,7 @@ footer ul{margin:6px 0 0;padding-left:18px}
     <div class="s-head">
       <p class="eyebrow"><span class="num">04</span>부수 역량 · AI 서비스 설계</p>
       <h2 id="h-agentic">에이전틱 AI 시대의<br>통합적 UX 변화 패러다임</h2>
-      <p>화면을 누르던 사용자가, 말하고 확인하는 사용자로. AI가 의도를 받아 스스로 묻고 · 확인하고 · 저장까지 잇는 UX를 APEX MY BODY에 직접 설계했습니다. 천천히 스크롤해 보세요.</p>
+      <p>화면을 누르던 사용자가, 말하고 확인하는 사용자로. AI가 의도를 받아 스스로 묻고 · 확인하고 · 저장까지 잇는 UX를 AI 에이전트 기반 오픈소스 헬스케어 솔루션 APEX MY BODY에 직접 설계했습니다. 천천히 스크롤해 보세요.</p>
     </div>
   </div>
 
@@ -763,7 +764,7 @@ footer ul{margin:6px 0 0;padding-left:18px}
     </aside>
     <div class="bridge">
       <p>고정된 UI에 의존하지 않는 UX로<br>사용성 지표 전방위 개선 효과 도출</p>
-      <a href="#cases">3번 사례의 북극성 지표, 4주 기록 유지로 ↑</a>
+      <a href="#cases">3번 사례의 북극성 지표 — 활성 사용자 평균 리텐션 기간 4주 달성 ↑</a>
     </div>
   </div>
 </section>
